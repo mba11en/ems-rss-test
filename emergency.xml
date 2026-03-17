@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Facility Alerts</title>
+    <link>http://localhost</link>
+    <description>Emergency Broadcast System</description>
+    <ttl>1</ttl>
+    <item>
+      <title>!! EMERGENCY ALERT !! Severe Weather Warning in effect. Please proceed to the nearest exit calmly.</title>
+      <description>Test Alert System</description>
+      <pubDate>Tue, 10 Feb 2026 08:30:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
